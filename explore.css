@@ -1,0 +1,15 @@
+.badge-category {
+    background: #0d6efd;
+    color: white;
+    padding: 6px 10px;
+    font-size: 0.75rem;
+}
+
+.price {
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.rating {
+    font-size: 1rem;
+}

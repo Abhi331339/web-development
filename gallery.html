@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Gallery</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .card {
+      background: #222;
+      border-radius: 10px;
+      width: 220px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(255,255,255,0.1);
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      border-radius: 10px;
+      width: 200px;
+      height: 250px;
+      object-fit: cover;
+    }
+    .price {
+      margin-top: 10px;
+    }
+    .btn {
+      display: inline-block;
+      margin-left: 10px;
+      padding: 5px 10px;
+      background: #ff9800;
+      color: black;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #111;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <h1>✨Featured Products✨</h1>
+    <p>Explore the beauty of art and its rich cultural history</p>
+  </header>
+
+  <main>
+    <section class="gallery container">
+      <div class="card">
+        <img src="https://img.jagranjosh.com/images/2023/October/4102023/Moa-Lisa-Expensive.jpg" alt="Mona Lisa">
+        <b>Mona Lisa</b>
+        <p>The Mona Lisa is a famous half-length portrait painting by Italian Renaissance artist Leonardo da Vinci.</p>
+        <p class="price">$1 billion <a class="btn" href="#">View</a></p>
+      </div>
+
+      <div class="card">
+        <img src="https://artstreet.in/cdn/shop/products/71Y_gZbl37L._SL1500_875x700.jpg?v=1755505280" alt="Nature">
+        <b>Nature</b>
+        <p>This vibrant painting captures the beauty of a sailboat gliding peacefully.</p>
+        <p class="price">$120 <a class="btn" href="#">View</a></p>
+      </div>
+
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/c1/0d/d4/c10dd4ea71132448a51cb4a69edf9c28.jpg" alt="Sunglasses">
+        <b>Butterfly Dreams</b>
+        <p>A captivating contemporary portrait of a young woman with piercing blue eyes.</p>
+        <p class="price">$250 <a class="btn" href="#">View</a></p>
+      </div>
+
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/28/13/49/28134909645d6e9e7f5dce9cd29af92f.jpg" alt="Classic Watch">
+        <b>Timeless Reflections</b>
+        <p>This evocative piece depicts a classic timepiece framed within an abstract composition of bold colours and forms.</p>
+        <p class="price">$135 <a class="btn" href="#">View</a></p>
+      </div>
+    </section>
+  </main>
+<footer><p>&copy; 2025 Designed by our team</p></footer>
+
+</body>
+</html>

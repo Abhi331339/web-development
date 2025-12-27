@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* simple visibility control */
+        #paintings {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <h1 class="title">ArtGallery</h1>
+    <ul>
+        <li><a href="#" onclick="showHome()">Home</a></li>
+        <li><a href="gallery.html" onclick="showPaintings()">Gallery</a></li>
+        <li><a href="virtualgallery.html">Virtual Tour</a></li>
+        <li><a href="About.html">About</a></li>
+    </ul>
+</header>
+
+<!-- HOME SECTION -->
+<section class="welcome" id="home">
+    <h1>Welcome to My Virtual Art Gallery</h1>
+    <p>Explore and discover modern creative.</p>
+
+    <a href="#" class="button" onclick="showPaintings()">Explore</a>
+</section>
+
+<!-- PAINTINGS SECTION (HIDDEN INITIALLY) -->
+<section class="gallery" id="paintings">
+
+    <div class="card">
+        <img src="https://img.jagranjosh.com/images/2023/October/4102023/Moa-Lisa-Expensive.jpg" alt="Mona Lisa">
+        <h4>Mona Lisa</h4>
+        <p>The Mona Lisa is a famous portrait by Leonardo da Vinci.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://artstreet.in/cdn/shop/products/71Y_gZbl37L._SL1500_875x700.jpg?v=1755505280" alt="Nature">
+        <h4>Nature</h4>
+        <p>This painting captures the beauty of nature.</p>
+    </div>
+
+    <div class="card">
+        <img src="https://i.pinimg.com/736x/c1/0d/d4/c10dd4ea71132448a51cb4a69edf9c28.jpg" alt="Butterfly Dreams">
+        <h4>Butterfly Dreams</h4>
+        <p>A contemporary portrait artwork.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2025 Art Gallery | Designed by our team</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+    function showPaintings() {
+        document.getElementById("home").style.display = "none";
+        document.getElementById("paintings").style.display = "flex";
+    }
+
+    function showHome() {
+        document.getElementById("paintings").style.display = "none";
+        document.getElementById("home").style.display = "block";
+    }
+</script>
+
+</body>
+</html>

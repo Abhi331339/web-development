@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Virtual Art Gallery</title>
+
+<style>
+:root{
+  --bg:#f3eee8;
+  --card:#ffffff;
+  --text:#2e2e2e;
+  --accent:#7a4a2e;
+  --header:#e6d6c9;
+}
+
+body.dark{
+  --bg:#111;
+  --card:#1c1c1c;
+  --text:#f2f2f2;
+  --accent:#7b1e2b;
+  --header:#000;
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  transition:0.3s;
+}
+
+header{
+  background:var(--header);
+  padding:20px;
+  text-align:center;
+  position:relative;
+}
+
+header h1{margin:0}
+header p{margin:5px 0 0}
+
+.toggle{
+  position:absolute;
+  top:20px;
+  right:20px;
+  padding:6px 12px;
+  border:none;
+  cursor:pointer;
+  background:var(--accent);
+  color:#fff;
+  border-radius:4px;
+}
+
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  padding:30px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.card{
+  background:var(--card);
+  border-radius:8px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 4px 8px rgba(0,0,0,0.15);
+  transition:transform 0.3s;
+}
+
+.card:hover{transform:scale(1.03)}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card h3{margin:10px 0 5px}
+.card p{font-size:0.9em; padding:0 10px 15px}
+
+footer{
+  text-align:center;
+  padding:10px;
+  background:var(--header);
+  font-size:0.9em;
+}
+
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+</style>
+</head>
+
+<body>
+<header>
+  <h1>Virtual Art Gallery</h1>
+  <p>Explore a world of creativity and imagination</p>
+  <button class="toggle" onclick="toggleTheme()">Theme</button>
+</header>
+
+<section class="gallery">
+  <div class="card">
+    <img src="https://cdn.britannica.com/24/189624-050-F3C5BAA9/Mona-Lisa-oil-wood-panel-Leonardo-da.jpg?w=400&h=300&c=crop" alt="Mona Lisa">
+    <h3>Mona Lisa</h3>
+    <p>The Mona Lisa is a portrait painting.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://ocean.lv/wp-content/uploads/2014/01/PARIS-INSIDE-360-degree-virtual-tour-of-Paris-6.jpg" alt="Nature">
+    <h3>Nature</h3>
+    <p>360 degree beauty of nature.</p>
+  </div>
+
+  <div class="card">
+    <img src="https://media.tacdn.com/media/attractions-splice-spp-674x446/0a/f6/ee/7d.jpg" alt="Taj Mahal">
+    <h3>Taj Mahal</h3>
+    <p>A timeless reflection of love.</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Sunset Art Gallery | <a href="Task3/index.html">index</a></p>
+</footer>
+
+<script>
+function toggleTheme(){
+  document.body.classList.toggle("dark");
+}
+</script>
+</body>
+</html>
